@@ -1,0 +1,118 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7efe1">
+<meta name="description" content="Débora and Thales are getting married! A special invitation to share this moment with us.">
+<title>Débora and Thales — 27.03.2027</title>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Débora &amp; Thales | Our wedding">
+<meta property="og:description" content="Open the envelope to discover our wedding invitation.">
+<meta property="og:site_name" content="Débora &amp; Thales | Our wedding">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="{{ '/english.html' | absolute_url }}">
+<meta property="og:image" content="{{ '/convite-preview-en.jpg' | absolute_url }}">
+<meta property="og:image:secure_url" content="{{ '/convite-preview-en.jpg' | absolute_url }}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="Beige floral wedding envelope with Débora and Thales’s gold seal">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Débora &amp; Thales | Our wedding">
+<meta name="twitter:description" content="Open the envelope to discover our wedding invitation.">
+<meta name="twitter:image" content="{{ '/convite-preview-en.jpg' | absolute_url }}">
+</head>
+<body>
+<main id="invitation">
+<section class="intro" id="intro" aria-label="Wedding invitation envelope">
+  <div class="cover" id="cover">
+    <img class="cover-image" src="envelope-en.png" alt="" aria-hidden="true">
+    <button class="seal" id="seal" aria-label="Click the seal to open the invitation"></button>
+  </div>
+</section>
+<div id="story" hidden>
+<section id="hero" class="hero" aria-label="Débora and Thales are getting married">
+  <video class="hero-video" id="hero-video" src="passarinhos.mp4" poster="passarinhos-poster.webp" preload="auto" muted playsinline loop aria-label="Birds over the lake at sunset"></video>
+  <div class="hero-title">
+    <h1>Débora and Thales</h1>
+    <p class="script">Are getting married!</p>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+<section class="date-section" aria-labelledby="date-title">
+  <div class="date-content reveal">
+    <h2 id="date-title" class="script">Date &amp; time</h2>
+    <p class="scratch-instruction">Scratch to reveal the date and time</p>
+    <div class="scratch-grid" id="scratch-grid">
+      <div class="scratch-item">
+        <button class="scratch-card" data-value="27" data-label="Day" aria-label="Reveal day">
+          <span class="scratch-value" aria-hidden="true">27</span>
+          <canvas class="scratch-surface" aria-hidden="true"></canvas>
+        </button>
+        <span class="scratch-label">Day</span>
+      </div>
+      <div class="scratch-item">
+        <button class="scratch-card" data-value="03" data-label="Month" aria-label="Reveal month">
+          <span class="scratch-value" aria-hidden="true">03</span>
+          <canvas class="scratch-surface" aria-hidden="true"></canvas>
+        </button>
+        <span class="scratch-label">Month</span>
+      </div>
+      <div class="scratch-item">
+        <button class="scratch-card scratch-year" data-value="2027" data-label="Year" aria-label="Reveal year">
+          <span class="scratch-value" aria-hidden="true">2027</span>
+          <canvas class="scratch-surface" aria-hidden="true"></canvas>
+        </button>
+        <span class="scratch-label">Year</span>
+      </div>
+      <div class="scratch-item scratch-time-item">
+        <button class="scratch-card scratch-time" data-value="4:30 PM" data-label="Time" aria-label="Reveal time">
+          <span class="scratch-value" aria-hidden="true">4:30 PM</span>
+          <canvas class="scratch-surface" aria-hidden="true"></canvas>
+        </button>
+        <span class="scratch-label">Time</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="venue" aria-labelledby="venue-title">
+  <div class="venue-art"><img src="local.webp" alt="Lake and outdoor deck at sunset"></div>
+  <div class="venue-copy reveal">
+    <h2 id="venue-title" class="script">Recanto D’Angelo</h2>
+    <p><span class="pin" aria-hidden="true">♥</span> Rural Lagoa Azul (Km 6), Osvaldo Cruz, São Paulo, Brazil</p>
+  </div>
+</section>
+<section id="letter-section" class="letter-section" aria-label="A message from the couple">
+  <div class="letter-sticky">
+    <div class="hearts" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
+    <div class="mail">
+      <div class="mail-back"></div>
+      <div class="mail-flap"></div>
+      <article class="message">
+        <span class="message-heart" aria-hidden="true">♥</span>
+        <p>Having you in our lives fills us with gratitude, and sharing this moment with you will be a joy we will carry in our hearts forever.</p>
+      </article>
+      <div class="mail-pocket"></div>
+    </div>
+  </div>
+</section>
+<section class="rsvp" aria-label="RSVP">
+  <a id="rsvp" class="rsvp-hit" href="https://noivos.casar.com/debora-mayumi-e-thales/logon" aria-label="RSVP here">
+    <div class="rsvp-art"><img src="aquarela.webp" alt="Watercolour illustration of the lake and deck"></div>
+    <div class="rsvp-copy reveal">
+      <span class="rsvp-button"><span class="check" aria-hidden="true"></span><span>RSVP here</span></span>
+    </div>
+  </a>
+</section>
+<footer><img class="monogram-art" src="monograma.webp" alt="Débora and Thales’s gold monogram"><p>27.03.2027</p></footer>
+</div>
+</main>
+<audio id="wedding-music" src="musica.mp3" preload="auto" loop></audio>
+<button id="music-toggle" class="music-toggle" type="button" aria-label="Pause music" title="Pause music" hidden><span aria-hidden="true">♫</span><span class="music-off" aria-hidden="true"></span></button>
+<script src="script.js"></script>
+</body>
+</html>
