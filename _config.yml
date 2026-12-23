@@ -1,0 +1,6 @@
+title: Débora e Thales — Convite de casamento
+description: Convite digital de casamento de Débora e Thales.
+plugins:
+  - jekyll-github-metadata
+exclude:
+  - README.md
