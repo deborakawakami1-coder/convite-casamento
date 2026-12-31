@@ -25,6 +25,13 @@ layout: null
 <meta name="twitter:title" content="Débora &amp; Thales | Our wedding">
 <meta name="twitter:description" content="Open the envelope to discover our wedding invitation.">
 <meta name="twitter:image" content="{{ '/convite-preview-en.jpg' | absolute_url }}">
+<style>
+/* The entire closing illustration links to the wedding website. */
+.rsvp-copy .website-title{font-family:var(--script);font-size:clamp(29px,7.4vw,53px);font-weight:400;line-height:1.08;display:block;padding:0 0 9px;color:#975938;text-wrap:balance}
+.rsvp-copy .website-details{display:block;font-family:var(--serif);font-size:clamp(14px,3.6vw,22px);font-weight:600;line-height:1.4;color:#795132;text-wrap:balance}
+.rsvp-copy .website-details span{white-space:nowrap}
+.rsvp-hit:hover .website-title{color:#72441f}
+</style>
 </head>
 <body>
 <main id="invitation">
@@ -100,11 +107,12 @@ layout: null
     </div>
   </div>
 </section>
-<section class="rsvp" aria-label="RSVP">
-  <a id="rsvp" class="rsvp-hit" href="https://noivos.casar.com/debora-mayumi-e-thales/logon" aria-label="RSVP here">
+<section class="rsvp" aria-label="Wedding website">
+  <a id="rsvp" class="rsvp-hit" href="https://noivos.casar.com/debora-mayumi-e-thales" aria-label="Visit our wedding website: RSVP, Gift Registry, Wedding Details">
     <div class="rsvp-art"><img src="aquarela.webp" alt="Watercolour illustration of the lake and deck"></div>
     <div class="rsvp-copy reveal">
-      <span class="rsvp-button"><span class="check" aria-hidden="true"></span><span>RSVP here</span></span>
+      <span class="website-title">Visit our wedding website</span>
+      <span class="website-details"><span>RSVP</span> <span aria-hidden="true">•</span> <span>Gift Registry</span> <span aria-hidden="true">•</span> <span>Wedding Details</span></span>
     </div>
   </a>
 </section>

@@ -25,6 +25,13 @@ layout: null
 <meta name="twitter:title" content="Débora &amp; Thales | Nosso casamento">
 <meta name="twitter:description" content="Abra o envelope e descubra nosso convite.">
 <meta name="twitter:image" content="{{ '/convite-preview-pt.jpg' | absolute_url }}">
+<style>
+/* The entire closing illustration links to the wedding website. */
+.rsvp-copy .website-title{font-family:var(--script);font-size:clamp(29px,7.4vw,53px);font-weight:400;line-height:1.08;display:block;padding:0 0 9px;color:#975938;text-wrap:balance}
+.rsvp-copy .website-details{display:block;font-family:var(--serif);font-size:clamp(14px,3.6vw,22px);font-weight:600;line-height:1.4;color:#795132;text-wrap:balance}
+.rsvp-copy .website-details span{white-space:nowrap}
+.rsvp-hit:hover .website-title{color:#72441f}
+</style>
 </head>
 <body>
 <main id="invitation">
@@ -100,11 +107,12 @@ layout: null
     </div>
   </div>
 </section>
-<section class="rsvp" aria-label="Confirmação de presença">
-  <a id="rsvp" class="rsvp-hit" href="https://noivos.casar.com/debora-mayumi-e-thales/logon" aria-label="Confirme sua presença aqui">
+<section class="rsvp" aria-label="Site do casamento">
+  <a id="rsvp" class="rsvp-hit" href="https://noivos.casar.com/debora-mayumi-e-thales" aria-label="Acesse o site do nosso casamento: Confirmação de presença, Lista de presentes, Informações">
     <div class="rsvp-art"><img src="aquarela.webp" alt="Ilustração em aquarela do lago e deck"></div>
     <div class="rsvp-copy reveal">
-      <span class="rsvp-button"><span class="check" aria-hidden="true"></span><span>Confirme sua presença aqui</span></span>
+      <span class="website-title">Acesse o site do nosso casamento</span>
+      <span class="website-details"><span>Confirmação de presença</span> <span aria-hidden="true">•</span> <span>Lista de presentes</span> <span aria-hidden="true">•</span> <span>Informações</span></span>
     </div>
   </a>
 </section>
